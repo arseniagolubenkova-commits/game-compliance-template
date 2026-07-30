@@ -23,12 +23,12 @@ Two documents for auditing and tracking legal/compliance requirements on games b
 
 ## How this relates to the human QA spreadsheet and ClickUp
 
-This repo's `.md` files are one piece of a three-piece system. Each piece answers a different question, for a different audience, at a different point in the release lifecycle:
+The compliance checklist above is one piece of a three-piece system. Each piece answers a different question, for a different audience, at a different point in the release lifecycle:
 
 | Piece | Question it answers | Audience | When it runs |
 |---|---|---|---|
 | **ClickUp** | What release-gating work exists, who owns it, is it done? | PM/leads, whole team | Ongoing, kickoff to ship |
-| **`game-legal-compliance-checklist.md`** (this repo) | Does the *codebase* actually implement each legal requirement? | Devs / an auditing agent, reading code | Any time, even pre-build (code review) |
+| [`game-legal-compliance-checklist.md`](./game-legal-compliance-checklist.md) | Does the *codebase* actually implement each legal requirement? | Devs / an auditing agent, reading code | Any time, even pre-build (code review) |
 | **QA spreadsheet** ("Prototype Game Legal QA") | Does the *running build* behave correctly per territory/platform? | Human QA testers, on a real build/device | Once a testable build exists, pre-release sign-off |
 
 **Why they're not the same list:** the checklist verifies the implementation exists in the code; the QA spreadsheet verifies that implementation actually works at runtime, broken out per territory and platform (e.g. separate rows for Android vs iOS age APIs, EU/UK vs US OneTrust flows) — detail that doesn't belong in a code-audit checklist. A requirement typically appears once in each, worded for its audience, and both should be updated together if a requirement's wording changes.
