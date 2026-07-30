@@ -10,7 +10,7 @@ The operator provides three things:
 ## Step 1. Clone and audit the repository
 
 - Clone the repository locally.
-- Use [`1.1 GAME_LEGAL_COMPLIANCE_TEMPLATE.md`](./1.1%20GAME_LEGAL_COMPLIANCE_TEMPLATE.md) (in this same repo) to structure the audit — go through its checklist items against the game's codebase and fill in Status/Notes as described in that template's own instructions. The filled-in template is the evidence base for which tasks get tagged in the steps below.
+- Use [`game-legal-compliance-checklist.md`](./game-legal-compliance-checklist.md) (in this same repo) to structure the audit — go through its checklist items against the game's codebase and fill in Status/Notes as described in that template's own instructions. The filled-in template is the evidence base for which tasks get tagged in the steps below.
 - Go through the codebase to determine which features are actually implemented (not just referenced in ClickUp tasks).
 - Pay attention to:
   - Randomized reward mechanics (wheel/loot mechanics, gacha, etc.) — see the Loot Boxes rule below.

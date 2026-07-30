@@ -4,7 +4,7 @@ Two documents for auditing and tracking legal/compliance requirements on games b
 
 ## Files
 
-### [`1.1 GAME_LEGAL_COMPLIANCE_TEMPLATE.md`](./1.1%20GAME_LEGAL_COMPLIANCE_TEMPLATE.md)
+### [`game-legal-compliance-checklist.md`](./game-legal-compliance-checklist.md)
 **What it is:** A checklist template for auditing a single game's codebase against compliance requirements (auth, age gate, ToS/Privacy Policy, consent management, geo-fencing, attribution/analytics, loot boxes, ads, settings, support, IAP).
 
 **When to use it:** Hand this to an AI agent (or a human reviewer) together with a link to a game's repo. The agent reads the codebase and fills in `Status` / `Notes` for every item, then produces an Audit Summary of what's missing or partial.
